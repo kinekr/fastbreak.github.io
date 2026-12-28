@@ -1,1 +1,117 @@
-fastbreak
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>fastbreak</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101010;
+      color: white;
+    }
+    header {
+      padding: 22px;
+      background: #080808;
+      text-align: center;
+      border-bottom: 3px solid #b6ff00;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 38px;
+      letter-spacing: 3px;
+    }
+    header span { color: #b6ff00; }
+    nav { margin-top: 15px; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    .hero {
+      padding: 75px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #202020, #080808);
+    }
+    .hero h2 { font-size: 42px; margin-bottom: 12px; }
+    .hero p { color: #ccc; font-size: 18px; }
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 28px;
+      background: #b6ff00;
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+    section { padding: 35px 20px; text-align: center; }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+    }
+    .product {
+      background: #202020;
+      padding: 25px;
+      border-radius: 10px;
+      width: 220px;
+    }
+    .product h3 { color: #b6ff00; }
+    footer {
+      padding: 20px;
+      text-align: center;
+      background: #080808;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>fast<span>break</span></h1>
+    <nav>
+      <a href="#start">Start</a>
+      <a href="#produkty">Produkty</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="start">
+      <h2>Graj na swoich zasadach.</h2>
+      <p>Sportowy styl. Energia. Pasja.</p>
+      <a class="button" href="#produkty">Zobacz ofertę</a>
+    </div>
+
+    <section id="produkty">
+      <h2>Nasza oferta</h2>
+      <div class="products">
+        <div class="product">
+          <h3>Piłka nożna</h3>
+          <p>Sprzęt dla miłośników futbolu.</p>
+        </div>
+        <div class="product">
+          <h3>Trening</h3>
+          <p>Akcesoria do aktywności.</p>
+        </div>
+        <div class="product">
+          <h3>Odzież sportowa</h3>
+          <p>Wygoda na co dzień i na trening.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <p>Napisz do nas: kontakt@fastbreak.pl</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 fastbreak
+  </footer>
+</body>
+</html>
